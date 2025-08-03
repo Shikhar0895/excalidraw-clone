@@ -7,10 +7,12 @@ import { useAuth } from "@/hooks/useAuth";
  const Navbar = () => {
 
     const { signOut } = authClient;
+    
     const authState = useAuthStore((state) => state.authState)
     const setMode = useAuthStore((state) => state.setMode)
     const  logout = useAuthStore((state) => state.logout)
     
+    const { fetchedSessionData } = useAuth()
 
     
 
